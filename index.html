@@ -1,80 +1,212 @@
+
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
-<meta name="google-site-verification" content="Je2ZJ60M3yDPW1EEcoOFXM5teqtJVU47W0YN3SpwwQo" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>سایت من | GitHub Pages</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="icon" type="image/png" href="logo.png">
+  <meta charset="UTF-8">
+  <meta name="google-site-verification" content="Je2ZJ60M3yDPW1EEcoOFXM5teqtJVU47W0YN3SpwwQo">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101010">
+  <meta name="description" content="تعمیرات تخصصی خودروهای تویوتا، تعمیرگاه، رنگ و کاور و خدمات تیونینگ">
+  <title>تعمیرات تخصصی تویوتا | سواریش با شما، تعمیرش با ما</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="logo.png">
 </head>
 <body>
 
-    <!-- هدر با تصویر بنر -->
-    <header class="hero">
-        <img src="header.png" alt="بنر سایت" class="hero-banner">
-        <div class="hero-overlay"></div>
-        <div class="hero-content">
-            <img src="logo.png" alt="لوگو" class="logo">
-            <h1>سواریش با شما تعمیرش با ما </h1>
-            <p> تعمیرات تخصصی تویوتا</p>
-        </div>
-    </header>
+<header class="hero" id="home">
+  <div class="hero-shade"></div>
 
-    <!-- نوار ناوبری -->
-    <nav class="navbar">
-        <ul>
-            <li><a href="#home">خانه</a></li>
-            <li><a href="#about">درباره ما</a></li>
-            <li><a href="#services">خدمات</a></li>
-            <li><a href="#contact">تماس</a></li>
-        </ul>
-    </nav>
+  <nav class="navbar">
+    <a href="#home" class="brand">
+      <img src="logo.png" alt="لوگوی مجموعه">
+      <span>TOYOTA <b>SERVICE</b></span>
+    </a>
 
-    <!-- بخش اصلی -->
-    <main class="container">
-        <section id="about" class="card">
-            <h2>درباره ما</h2>
-            <div class="content">
-                <img src="toyotaaaa.png" alt="تصویر محتوا" class="content-img">
-                <p>
-                    در مجموعه ما، تویوتا فقط یک برند خودرو نیست؛ یک تعهد به کیفیت و دوام است. ما با تکیه بر دانش فنی و تجربه سالها کار بر روی خودروهای تویوتا، خدماتی تخصصی و مطمئن برای نگهداری و تعمیر خودروی شما ارائه میدهیم.
+    <button class="menu-toggle" id="menuToggle" aria-label="باز کردن منو" aria-expanded="false">☰</button>
 
-تیم فنی ما با استفاده از تجهیزات بهروز و قطعات اصیل، سلامت خودروی شما را در بالاترین سطح نگه میدارد. ما معتقدیم که هر خودروی تویوتا شایسته بهترین مراقبت است و هر مشتری شایسته صادقانهترین مشاوره.
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">خانه</a></li>
+      <li><a href="#about">درباره ما</a></li>
+      <li><a href="#services">خدمات</a></li>
+      <li><a href="#gallery">گالری</a></li>
+      <li><a href="#booking">رزرو خدمات</a></li>
+      <li><a href="#contact">تماس با ما</a></li>
+    </ul>
+  </nav>
 
-هدف ما این است که با خدمات باکیفیت و قیمت منصفانه، آرامش خاطر را به شما هدیه دهیم.
-                </p>
-            </div>
-        </section>
+  <div class="hero-content">
+    <span class="eyebrow">PREMIUM TOYOTA CARE</span>
+    <h1>سواریش با شما،<br><span>تعمیرش با ما</span></h1>
+    <p>تجربه‌ای متفاوت از خدمات تخصصی خودروهای تویوتا</p>
+    <div class="hero-buttons">
+      <a href="#booking" class="btn btn-red">رزرو خدمات <span>←</span></a>
+      <a href="#services" class="btn btn-outline">مشاهده خدمات</a>
+    </div>
+  </div>
 
-        <section id="services" class="card">
-            <h2>خدمات ما</h2>
-            <div class="grid">
-                <div class="grid-item">
-                    <h3> 🛠 تعمیرگاه</h3>
-                    <p>تعمیر تخصصی.</p>
-                </div>
-                <div class="grid-item">
-                    <h3> 🖌 رنگ و کاور</h3>
-                    <p>بهترین متریال.</p>
-                </div>
-                <div class="grid-item">
-                    <h3> 🚗 تیونینگ</h3>
-                    <p>تقویت انجین.</p>
-                </div>
-            </div>
-        </section>
+  <div class="hero-bottom">
+    <span>PRECISION · QUALITY · TRUST</span>
+    <span>01 / TOYOTA SERVICE</span>
+  </div>
+</header>
 
-        <section id="contact" class="card">
-            <h2>تماس با ما</h2>
-            <p>برای ارتباط با ما از طریق ایمیل زیر اقدام کنید:</p>
-            <p><a href="@poriyab4 , ‎@m_o_h_a_m_m_a_d_2008">info@example.com</a></p>
-        </section>
-    </main>
+<main>
 
-    <!-- فوتر -->
-    <footer>
-        <p>© 2025 تمامی حقوق محفوظ است | ساخته شده با ❤️ روی GitHub Pages</p>
-    </footer>
+  <section id="about" class="section container reveal">
+    <div class="section-heading">
+      <span class="eyebrow">ABOUT OUR WORKSHOP</span>
+      <h2>مراقبت حرفه‌ای، <span>اعتماد همیشگی</span></h2>
+    </div>
 
+    <div class="about-layout">
+      <div class="about-image">
+        <img src="toyotaaaa.png" alt="خدمات تخصصی خودروهای تویوتا">
+        <div class="image-label">TOYOTA SPECIALIST</div>
+      </div>
+
+      <div class="about-text">
+        <h3>تویوتا فقط یک خودرو نیست؛ یک تعهد به کیفیت است.</h3>
+        <p>
+          در مجموعه ما، تویوتا فقط یک برند خودرو نیست؛ یک تعهد به کیفیت و دوام است.
+          ما با تکیه بر دانش فنی و تجربه سال‌ها کار بر روی خودروهای تویوتا،
+          خدماتی تخصصی و مطمئن برای نگهداری و تعمیر خودروی شما ارائه می‌دهیم.
+        </p>
+        <p>
+          تیم فنی ما با استفاده از تجهیزات به‌روز و قطعات مناسب،
+          سلامت خودروی شما را در بالاترین سطح نگه می‌دارد.
+          ما معتقدیم هر خودروی تویوتا شایسته بهترین مراقبت است
+          و هر مشتری شایسته صادقانه‌ترین مشاوره.
+        </p>
+        <a href="#booking" class="text-link">درخواست مشاوره <span>←</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="section dark-section">
+    <div class="container reveal">
+      <div class="section-heading center">
+        <span class="eyebrow">WHAT WE DO</span>
+        <h2>خدمات <span>تخصصی ما</span></h2>
+        <p>مراقبت کامل از خودروی شما با توجه به نیازهای آن</p>
+      </div>
+
+      <div class="services-grid">
+        <article class="service-card">
+          <div class="service-icon">⚙️</div>
+          <span class="service-number">01</span>
+          <h3>تعمیرگاه تخصصی</h3>
+          <p>بررسی فنی، عیب‌یابی و تعمیر بخش‌های مختلف خودروهای تویوتا.</p>
+          <a href="#booking">درخواست سرویس ←</a>
+        </article>
+
+        <article class="service-card featured">
+          <div class="service-icon">🎨</div>
+          <span class="service-number">02</span>
+          <h3>رنگ و کاور</h3>
+          <p>خدمات ظاهری خودرو با توجه به سلیقه شما و انتخاب متریال مناسب.</p>
+          <a href="#booking">درخواست سرویس ←</a>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon">🏎️</div>
+          <span class="service-number">03</span>
+          <h3>تیونینگ</h3>
+          <p>خدمات ارتقای ظاهری و فنی خودرو با بررسی نیاز و شرایط آن.</p>
+          <a href="#booking">درخواست سرویس ←</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery" class="section container reveal">
+    <div class="section-heading">
+      <span class="eyebrow">OUR GALLERY</span>
+      <h2>گالری <span>تصاویر</span></h2>
+      <p>نگاهی به خودروها و خدمات مجموعه</p>
+    </div>
+
+    <div class="gallery-grid">
+      <button class="gallery-item large" data-image="gallery1.jpg" aria-label="نمایش تصویر اول">
+        <img src="gallery1.jpg" alt="خودروی تویوتا">
+        <span>مشاهده تصویر ↗</span>
+      </button>
+      <button class="gallery-item" data-image="gallery2.jpg" aria-label="نمایش تصویر دوم">
+        <img src="gallery2.jpg" alt="خدمات تعمیر خودرو">
+        <span>مشاهده تصویر ↗</span>
+      </button>
+      <button class="gallery-item" data-image="gallery3.jpg" aria-label="نمایش تصویر سوم">
+        <img src="gallery3.jpg" alt="خدمات تخصصی خودرو">
+        <span>مشاهده تصویر ↗</span>
+      </button>
+    </div>
+  </section>
+
+  <section id="booking" class="section booking-section">
+    <div class="container booking-layout reveal">
+      <div class="booking-info">
+        <span class="eyebrow">BOOK YOUR SERVICE</span>
+        <h2>زمان مراقبت از<br><span>خودروی شماست.</span></h2>
+        <p>فرم را تکمیل کنید تا درخواست شما از طریق واتساپ برای مجموعه ارسال شود.</p>
+        <div class="booking-note">✦ ثبت درخواست به معنی تأیید قطعی زمان مراجعه نیست.</div>
+      </div>
+
+      <form class="booking-form" id="bookingForm">
+        <h3>درخواست رزرو خدمات</h3>
+
+        <label for="customerName">نام و نام خانوادگی</label>
+        <input id="customerName" name="name" type="text" placeholder="نام شما" required>
+
+        <label for="customerPhone">شماره تماس</label>
+        <input id="customerPhone" name="phone" type="tel" placeholder="شماره تماس شما" required>
+
+        <label for="carModel">مدل خودرو</label>
+        <input id="carModel" name="car" type="text" placeholder="مثلاً تویوتا کمری" required>
+
+        <label for="serviceType">نوع خدمات</label>
+        <select id="serviceType" name="service" required>
+          <option value="">انتخاب خدمات</option>
+          <option>تعمیرگاه تخصصی</option>
+          <option>رنگ و کاور</option>
+          <option>تیونینگ</option>
+          <option>مشاوره و بررسی خودرو</option>
+        </select>
+
+        <label for="bookingDate">تاریخ پیشنهادی مراجعه</label>
+        <input id="bookingDate" name="date" type="date" required>
+
+        <label for="description">توضیحات بیشتر</label>
+        <textarea id="description" name="description" rows="3" placeholder="توضیحات اختیاری..."></textarea>
+
+        <button type="submit" class="btn btn-red submit-btn">ارسال درخواست در واتساپ ←</button>
+        <p class="form-message" id="formMessage" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <section id="contact" class="section container reveal">
+    <div class="contact-card">
+      <div>
+        <span class="eyebrow">GET IN TOUCH</span>
+        <h2>در ارتباط <span>باشیم</span></h2>
+        <p>برای دریافت اطلاعات و مشاوره با مجموعه در ارتباط باشید.</p>
+      </div>
+      <a href="https://wa.me/" class="btn btn-red" target="_blank" rel="noopener">ارتباط در واتساپ ←</a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <a href="#home" class="footer-logo">TOYOTA <span>SERVICE</span></a>
+  <p>سواریش با شما، تعمیرش با ما</p>
+  <small>© 2026 تمامی حقوق محفوظ است.</small>
+</footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="نمایش تصویر">
+  <button id="closeLightbox" aria-label="بستن تصویر">×</button>
+  <img id="lightboxImage" src="" alt="تصویر بزرگ">
+</div>
+
+<script src="script.js"></script>
 </body>
 </html>
